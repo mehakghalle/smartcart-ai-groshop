@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smartcart-ai-groshop/static/css/main.8b05a480.css",
+    "main.js": "/smartcart-ai-groshop/static/js/main.d795223a.js",
+    "static/js/453.825386d9.chunk.js": "/smartcart-ai-groshop/static/js/453.825386d9.chunk.js",
+    "index.html": "/smartcart-ai-groshop/index.html",
+    "main.8b05a480.css.map": "/smartcart-ai-groshop/static/css/main.8b05a480.css.map",
+    "main.d795223a.js.map": "/smartcart-ai-groshop/static/js/main.d795223a.js.map",
+    "453.825386d9.chunk.js.map": "/smartcart-ai-groshop/static/js/453.825386d9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8b05a480.css",
+    "static/js/main.d795223a.js"
+  ]
+}
